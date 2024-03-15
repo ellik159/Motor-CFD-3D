@@ -1,0 +1,9 @@
+numpy
+scipy
+mpi4py
+matplotlib
+pyyaml
+vtk
+h5py
+# pandas  # might need later for data analysis
+# cupy   # for GPU acceleration TODO
