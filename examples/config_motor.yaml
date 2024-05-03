@@ -1,0 +1,35 @@
+# Motor CFD Simulation Configuration
+
+# Grid parameters
+nx: 40
+ny: 40
+nz: 60
+
+# Domain size (meters)
+Lx: 0.6
+Ly: 0.6
+Lz: 0.8
+
+# Physical properties (air at 20°C)
+rho: 1.225
+mu: 1.8e-5
+Cp: 1005.0
+k_thermal: 0.026
+
+# Time stepping
+dt: 0.002
+max_iter: 500
+
+# Convergence
+convergence_tol: 1.0e-4
+
+# Turbulence model: 'k-epsilon' or 'LES'
+turbulence_model: 'k-epsilon'
+
+# Solver settings
+alpha_p: 0.3
+alpha_u: 0.7
+
+# Output
+output_dir: 'results'
+save_freq: 25
